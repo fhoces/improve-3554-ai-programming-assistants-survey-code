@@ -1,0 +1,99 @@
+Checks on made-up answers (not the authors' data)
+passed	stops with a message when answers are missing	ours=(True, True)	want=(True, True)
+passed	M1 text and code together in the questionnaire	ours=True	want=True
+passed	M2 text and code together in the questionnaire	ours=True	want=True
+passed	M3 text and code together in the questionnaire	ours=True	want=True
+passed	M4 text and code together in the questionnaire	ours=True	want=True
+passed	M5 text and code together in the questionnaire	ours=True	want=True
+passed	M6 text and code together in the questionnaire	ours=True	want=True
+passed	M7 text and code together in the questionnaire	ours=True	want=True
+passed	M8 text and code together in the questionnaire	ours=True	want=True
+passed	M9 text and code together in the questionnaire	ours=True	want=True
+passed	M10 text and code together in the questionnaire	ours=True	want=True
+passed	M11 text and code together in the questionnaire	ours=True	want=True
+passed	M12 text and code together in the questionnaire	ours=True	want=True
+passed	M13 text and code together in the questionnaire	ours=True	want=True
+passed	M14 text and code together in the questionnaire	ours=True	want=True
+passed	M15 text and code together in the questionnaire	ours=True	want=True
+passed	M1 is the item about 'keystrokes'	ours=True	want=True
+passed	M2 is the item about 'faster'	ours=True	want=True
+passed	M3 is the item about 'remember'	ours=True	want=True
+passed	M4 is the item about 'starting points'	ours=True	want=True
+passed	M5 is the item about 'edge case'	ours=True	want=True
+passed	M6 is the item about 'requirements'	ours=True	want=True
+passed	M7 is the item about 'control'	ours=True	want=True
+passed	M8 is the item about 'debugging'	ours=True	want=True
+passed	M9 is the item about 'helpful'	ours=True	want=True
+passed	M10 is the item about 'access'	ours=True	want=True
+passed	M11 is the item about 'proprietary'	ours=True	want=True
+passed	M12 is the item about 'intellectual property'	ours=True	want=True
+passed	M13 is the item about 'distracting'	ours=True	want=True
+passed	M14 is the item about 'understand'	ours=True	want=True
+passed	M15 is the item about 'open-source'	ours=True	want=True
+passed	Q11 'Very important' is code 1 and 'Important' code 2 in the questionnaire	ours=True	want=True
+passed	answers read	ours=430	want=430
+passed	responses kept by the screening (C1)	ours=410	want=410
+passed	users at least monthly	ours=315	want=315
+passed	panel B base	ours=95	want=95
+passed	M1 answered	ours=291	want=291
+passed	M1 important	ours=132	want=132
+passed	M1 share (answered)	ours=0.4536	want=0.4536
+passed	M2 answered	ours=294	want=294
+passed	M2 important	ours=45	want=45
+passed	M2 share (answered)	ours=0.1531	want=0.1531
+passed	M3 answered	ours=283	want=283
+passed	M3 important	ours=201	want=201
+passed	M3 share (answered)	ours=0.7102	want=0.7102
+passed	M4 answered	ours=290	want=290
+passed	M4 important	ours=63	want=63
+passed	M4 share (answered)	ours=0.2172	want=0.2172
+passed	M5 answered	ours=293	want=293
+passed	M5 important	ours=143	want=143
+passed	M5 share (answered)	ours=0.4881	want=0.4881
+passed	M6 answered	ours=90	want=90
+passed	M6 important	ours=31	want=31
+passed	M6 share (answered)	ours=0.3444	want=0.3444
+passed	M7 answered	ours=90	want=90
+passed	M7 important	ours=77	want=77
+passed	M7 share (answered)	ours=0.8556	want=0.8556
+passed	M8 answered	ours=89	want=89
+passed	M8 important	ours=51	want=51
+passed	M8 share (answered)	ours=0.573	want=0.573
+passed	M9 answered	ours=85	want=85
+passed	M9 important	ours=18	want=18
+passed	M9 share (answered)	ours=0.2118	want=0.2118
+passed	M10 answered	ours=92	want=92
+passed	M10 important	ours=23	want=23
+passed	M10 share (answered)	ours=0.25	want=0.25
+passed	M11 answered	ours=85	want=85
+passed	M11 important	ours=23	want=23
+passed	M11 share (answered)	ours=0.2706	want=0.2706
+passed	M12 answered	ours=92	want=92
+passed	M12 important	ours=64	want=64
+passed	M12 share (answered)	ours=0.6957	want=0.6957
+passed	M13 answered	ours=87	want=87
+passed	M13 important	ours=40	want=40
+passed	M13 share (answered)	ours=0.4598	want=0.4598
+passed	M14 answered	ours=84	want=84
+passed	M14 important	ours=58	want=58
+passed	M14 share (answered)	ours=0.6905	want=0.6905
+passed	M15 answered	ours=90	want=90
+passed	M15 important	ours=44	want=44
+passed	M15 share (answered)	ours=0.4889	want=0.4889
+passed	switch named rows: users	ours=305	want=305
+passed	M1 share (all, switch C5)	ours=0.419	want=0.419
+passed	M2 share (all, switch C5)	ours=0.1429	want=0.1429
+passed	M3 share (all, switch C5)	ours=0.6381	want=0.6381
+passed	M4 share (all, switch C5)	ours=0.2	want=0.2
+passed	M5 share (all, switch C5)	ours=0.454	want=0.454
+passed	M6 share (all, switch C5)	ours=0.3263	want=0.3263
+passed	M7 share (all, switch C5)	ours=0.8105	want=0.8105
+passed	M8 share (all, switch C5)	ours=0.5368	want=0.5368
+passed	M9 share (all, switch C5)	ours=0.1895	want=0.1895
+passed	M10 share (all, switch C5)	ours=0.2421	want=0.2421
+passed	M11 share (all, switch C5)	ours=0.2421	want=0.2421
+passed	M12 share (all, switch C5)	ours=0.6737	want=0.6737
+passed	M13 share (all, switch C5)	ours=0.4211	want=0.4211
+passed	M14 share (all, switch C5)	ours=0.6105	want=0.6105
+passed	M15 share (all, switch C5)	ours=0.4632	want=0.4632
+passed	switch named rows changes M1's base	ours=True	want=True

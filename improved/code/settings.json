@@ -1,0 +1,67 @@
+{
+  "_about": "Every choice the paper leaves open. Each key names its place in the paper (arXiv v2, ICSE 2024 layout).",
+
+  "instrument_file": "Survey Instrument.docx",
+  "answers_file": "answers.csv",
+
+  "C7_column_pattern": "{question}_{row}",
+  "C7_header_rows_below_names": 2,
+
+  "C1_screening": {
+    "_place": "Section 3.1, Demographics: 'received 410 responses'. Not stated how responses were screened.",
+    "drop_preview": true,
+    "preview_channel_value": "preview",
+    "consent_questions": ["Q2", "Q3", "Q4"],
+    "consent_label": "Yes",
+    "require_finished": false
+  },
+
+  "C2_C3_users": {
+    "_place": "Section 4.2, first sentence: 'using an AI programming assistant on at least a monthly basis'.",
+    "usage_question": "Q5",
+    "usage_rows": "all",
+    "_usage_rows_alternative": "named: every row of Q5 except the one whose text starts with 'Other'",
+    "user_scale_label_prefixes": ["Always", "Often", "Sometimes", "Rarely"]
+  },
+
+  "C4_important": {
+    "_place": "Section 3.3: 'rated statements as being important or very important'.",
+    "label_prefixes_exact": ["Very important", "Important"]
+  },
+
+  "C5_denominator": {
+    "_place": "Section 3.2: 'All questions in the survey were optional'. The count behind each share is not printed.",
+    "mode": "answered",
+    "_alternative": "all: every user (panel A) or non-user (panel B) is in the denominator; a blank counts as not important"
+  },
+
+  "C6_right_number": {
+    "_place": "Table 2, right-hand italic number, no definition in the caption; Section 4.2 reads it as 'not important'.",
+    "label_prefixes_exact": ["Slightly important", "Not important at all"]
+  },
+
+  "table2_items": {
+    "_place": "Table 2 of the paper: each item is found in the questionnaire by the first words of its text.",
+    "A_question": "Q11",
+    "B_question": "Q6",
+    "A": {
+      "M1": "To have an autocomplete",
+      "M2": "To finish my programming tasks faster",
+      "M3": "To skip needing to go online",
+      "M4": "To discover potential ways",
+      "M5": "To find an edge case"
+    },
+    "B": {
+      "M6": "Code generation tools write code that doesn",
+      "M7": "It's hard to control",
+      "M8": "I spend too much time debugging",
+      "M9": "I don't think code generation tools provide",
+      "M10": "I don't want to use a tool that has access",
+      "M11": "I write and use proprietary code",
+      "M12": "To prevent potential intellectual property",
+      "M13": "I find the tool's suggestions too distracting",
+      "M14": "I don't understand the code",
+      "M15": "I don't want to use open-source code"
+    }
+  }
+}

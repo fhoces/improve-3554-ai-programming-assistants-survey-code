@@ -1,0 +1,11 @@
+__pycache__/
+*.pdf
+*.zip
+*.docx
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/instrument_items.tsv
+improved/out/table2_shares.tsv
+improved/out/run/
+improved/out/made-up-run/instrument_items.tsv
+improved/out/made-up-run/table2_shares.tsv

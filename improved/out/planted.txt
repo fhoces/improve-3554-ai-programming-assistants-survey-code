@@ -1,0 +1,9 @@
+caught	reversed scale (bottom two counted as important)	53 of 98 checks passed
+caught	only 'Very important' counted	53 of 98 checks passed
+caught	'tried but gave up' counted as a user	49 of 98 checks passed
+caught	users from one row of the usage question only	66 of 98 checks passed
+caught	M1 and M2 swapped	96 of 98 checks passed
+caught	previews kept	79 of 98 checks passed
+caught	refusals of consent kept	86 of 98 checks passed
+caught	blanks in the denominator although the switch says answered	83 of 98 checks passed
+8 of 8 planted errors caught

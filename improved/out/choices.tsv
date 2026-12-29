@@ -1,0 +1,9 @@
+choice	default	alternative (switch in code/settings.json)	place in the paper
+C1 screening to the 410 responses	keep responses that are not survey previews and answered Yes to the three consent items (Q2, Q3, Q4)	also require a finished survey; no screening	Section 3.1, Demographics ("received 410 responses"); the screening is not described
+C2 rows of the usage question that count	all six rows of Q5, Other included	the five named tools only	Section 4.2 ("an AI programming assistant"); Table 1 lists a write-in tool
+C3 at least monthly	Always, Often, Sometimes, Rarely (monthly); not "tried but gave up", not "don't know"	edit the list of labels	Section 4.2, first sentence; the questionnaire labels Rarely as monthly
+C4 important	top two points: Very important, Important	edit the list of labels	Section 3.3 ("important or very important")
+C5 denominator of each share	those in the base who answered the item	all in the base, a blank counted as not important	Section 3.2 ("All questions in the survey were optional"); counts per item not printed
+C6 right-hand italic number of Table 2	computed as a diagnostic only: bottom two points (Slightly important, Not important at all)	edit the list of labels	Table 2 caption gives no definition; Section 4.2 reads it as "not important"
+C7 layout of the answers file	Qualtrics CSV with numeric codes, three header rows, matrix columns named <question>_<row code>	pattern and header rows are settings	Section 3.2 (a Qualtrics survey); the export layout is not described
+C8 items of Q11 outside Table 2	the item on collaborating across languages and Other are not reported	add them to table2_items	Table 2 lists five reasons for using; the questionnaire holds seven rows
